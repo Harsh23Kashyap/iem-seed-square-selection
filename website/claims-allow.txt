@@ -1,0 +1,1 @@
+# Structural numbers shown in static pages (none expected); chart axis ends 60 and 80 are rendered by script.

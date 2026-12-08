@@ -1,0 +1,14 @@
+[project]
+name = "iem-selection-study"
+version = "0.1.0"
+requires-python = "==3.12.*"
+dependencies = [
+  "torch==2.5.1",
+  "numpy==2.1.3",
+  "scipy==1.14.1",
+  "pillow==11.0.0",
+  "pytest==8.3.3",
+]
+
+[tool.uv]
+package = false

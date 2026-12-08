@@ -1,0 +1,32 @@
+{
+ "n": 100,
+ "mean_iou": {
+  "selected": 0.7492734272032976,
+  "fixed78": 0.7652188465744257,
+  "random_pick": 0.7430645719915628,
+  "oracle_best_of_3": 0.8097988131642342,
+  "side44": 0.7202421346306801,
+  "side78": 0.7652188465744257,
+  "side92": 0.7585074011981487
+ },
+ "primary": {
+  "mean_diff": -0.015945419371128082,
+  "sd_diff": 0.12339761398694792,
+  "ci95": [
+   -0.03990271806716919,
+   0.008050304949283599
+  ],
+  "verdict": "inconclusive",
+  "margin": 0.02
+ },
+ "discordant": {
+  "selected_better": 39,
+  "fixed_better": 35
+ },
+ "picked_counts": {
+  "44": 64,
+  "78": 24,
+  "92": 12
+ },
+ "mechanism_check_oracle_agreement": 0.46
+}

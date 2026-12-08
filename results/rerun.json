@@ -1,0 +1,25 @@
+{
+ "label": "clean rerun, partial: first 100 of 360 cohort images",
+ "environment": "same locked environment/.venv (no new build); python -B, PYTHONDONTWRITEBYTECODE=1, empty PYTHONPYCACHEPREFIX and TORCH_HOME",
+ "commands": [
+  "from the toolkit folder: python3 -m prt heavy -- /usr/bin/env PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=<pkg>/private/rerun-empty-pycache TORCH_HOME=<pkg>/private/rerun-empty-torch <pkg>/environment/.venv/bin/python -B <pkg>/scripts/receipt.py <pkg>/results/receipts/rerun-clean.json.gz -- /usr/bin/env PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=<pkg>/private/rerun-empty-pycache <pkg>/environment/.venv/bin/python -B <pkg>/scripts/rerun_subset.py <pkg>/results/rerun-clean 100",
+  "python -B validate/compare_rerun.py results/rerun-clean results/rerun.json"
+ ],
+ "compared": [
+  "per_image[0:100].{44,78,92}.{iou,err,acc,dice}",
+  "picked square per image"
+ ],
+ "excluded_fields": [
+  "timings (progress.jsonl seconds)",
+  "summary.json (bootstrap and random pick depend on n, so a partial run's summary is not comparable)"
+ ],
+ "tolerances": {
+  "per-image fields": 0.0001,
+  "picked square": "exact"
+ },
+ "n_compared": 100,
+ "max_abs_gap": 0.0,
+ "matched": true,
+ "differences": [],
+ "not_rerun": "images 101 to 360 and the primary mean difference over 360; time box"
+}

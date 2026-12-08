@@ -1,0 +1,142 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/per_image.json": "7e739b9aedd247b755fd9dbae959b96fff8104599ccd7c38e43bd7a4bb3a3ef8",
+  "results/extension/summary.json": "49e741a526af9ea3364a77aaaf9afb142a5311d4c8964c64ec0fb369f0417d1f",
+  "cache/datasets/oxford-flowers-102/setid.mat": "46b8678f91fd95d3c8f4feab80d271a6c834a1dd896fe29fd3e6ad9ce5c8dccd"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "row count is 360",
+   "ok": true,
+   "detail": "360 rows"
+  },
+  {
+   "name": "ids unique",
+   "ok": true,
+   "detail": "360 distinct of 360"
+  },
+  {
+   "name": "cohort membership and order equal the first 360 'trnid' ids of setid.mat",
+   "ok": true,
+   "detail": "first mismatch at None"
+  },
+  {
+   "name": "cohort shares no image with the 100-image dev slice ('valid')",
+   "ok": true,
+   "detail": "0 shared"
+  },
+  {
+   "name": "every row has err, acc, iou, dice for sides 44, 78, 92",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "acc, iou, dice in [0, 1]; err finite and positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity dice = 2 IoU / (1 + IoU) within 1e-5 (float32)",
+   "ok": true,
+   "detail": "max abs gap 4.83e-08 over 1080 records"
+  },
+  {
+   "name": "accuracy is k / 16384 and at least 0.5",
+   "ok": true,
+   "detail": "max distance from a pixel count 0.00e+00"
+  },
+  {
+   "name": "summary.json equals the independent recomputation (floats within 1e-9)",
+   "ok": true,
+   "detail": "mismatched fields: []"
+  },
+  {
+   "name": "discordant pairs at least 50",
+   "ok": true,
+   "detail": "261 of 360"
+  },
+  {
+   "name": "picked counts sum to n",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "CI brackets the mean difference",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sealed files match results/freeze.json",
+   "ok": true,
+   "detail": "10 of 10 match; changed: []"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the first two rows",
+   "rejected": true,
+   "failed_checks": [
+    "cohort membership and order equal the first 360 'trnid' ids of setid.mat",
+    "summary.json equals the independent recomputation (floats within 1e-9)"
+   ]
+  },
+  {
+   "name": "score change: raise one fixed-78 IoU by 0.05",
+   "rejected": true,
+   "failed_checks": [
+    "identity dice = 2 IoU / (1 + IoU) within 1e-5 (float32)",
+    "summary.json equals the independent recomputation (floats within 1e-9)"
+   ]
+  },
+  {
+   "name": "membership change: replace one cohort id with image 1",
+   "rejected": true,
+   "failed_checks": [
+    "cohort membership and order equal the first 360 'trnid' ids of setid.mat"
+   ]
+  },
+  {
+   "name": "label flip: swap the 44 and 78 records of one image",
+   "rejected": true,
+   "failed_checks": [
+    "summary.json equals the independent recomputation (floats within 1e-9)"
+   ]
+  },
+  {
+   "name": "label flip: verdict changed to selection better",
+   "rejected": true,
+   "failed_checks": [
+    "summary.json equals the independent recomputation (floats within 1e-9)"
+   ]
+  },
+  {
+   "name": "score change: raise one inpainting error so the picked square changes",
+   "rejected": true,
+   "failed_checks": [
+    "summary.json equals the independent recomputation (floats within 1e-9)"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": -0.015709906361169285,
+  "ci95": [
+   -0.02715286918812328,
+   -0.004310482781794336
+  ],
+  "verdict": "selection worse",
+  "n": 360,
+  "discordant": {
+   "selected_better": 117,
+   "fixed_better": 144
+  },
+  "picked_counts": {
+   "44": 207,
+   "78": 87,
+   "92": 66
+  },
+  "oracle_agreement": 0.4111111111111111
+ },
+ "scope": "per-image records only; no masks were saved, so IoU itself is checked through identities, not recomputed from pixels"
+}

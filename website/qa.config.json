@@ -1,0 +1,18 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["iem-seed-squares-prefs"],
+  "steps": [
+    {"name": "select image 6766", "actions": [{"click": "[data-filter=all]"}, {"select": ["#case", "6766"]}], "expect": [{"text": ["#compare", "Image 6766: selection picked the 44 square"]}]},
+    {"name": "filter fixed better", "actions": [{"click": "[data-filter=fixed]"}], "expect": [{"text": ["#case-count", "^144 of 360 images shown$"]}]},
+    {"name": "filter selection better", "actions": [{"click": "[data-filter=selection]"}], "expect": [{"text": ["#case-count", "^117 of 360 images shown$"]}]},
+    {"name": "filter rule found best", "actions": [{"click": "[data-filter=matched]"}], "expect": [{"text": ["#case-count", "^148 of 360 images shown$"]}]},
+    {"name": "open limits", "actions": [{"click": "details:nth-of-type(2) summary"}], "expect": [{"visible": "details[open] .claim"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

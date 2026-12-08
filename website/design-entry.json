@@ -1,0 +1,9 @@
+{
+ "slug": "iem-seed-square-selection",
+ "institution": "University of Chicago",
+ "area": "computer vision: unsupervised object segmentation by inpainting error",
+ "accent": "#4c000f",
+ "type_pairing": "Big Caslon headings / Avenir Next text / Menlo figures",
+ "archetype": "cutting-mat split: question and paper result left, one real image's three seed squares right",
+ "signature": "seed-square plate: the 44, 78 and 92 starting squares to scale on the 128 frame, each tagged with saved inpainting error and IoU, the rule's pick solid and the fixed 78 dashed"
+}

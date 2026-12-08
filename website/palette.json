@@ -1,0 +1,124 @@
+{
+ "pairs": [
+  {
+   "name": "light ink on paper",
+   "fg": "#1d1a1a",
+   "bg": "#fbf8f3",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on paper",
+   "fg": "#5a5254",
+   "bg": "#fbf8f3",
+   "kind": "text"
+  },
+  {
+   "name": "light acc on paper",
+   "fg": "#4c000f",
+   "bg": "#fbf8f3",
+   "kind": "text"
+  },
+  {
+   "name": "light slate on paper",
+   "fg": "#2f5d7c",
+   "bg": "#fbf8f3",
+   "kind": "text"
+  },
+  {
+   "name": "light rule on paper",
+   "fg": "#8a8084",
+   "bg": "#fbf8f3",
+   "kind": "ui"
+  },
+  {
+   "name": "light ink on card",
+   "fg": "#1d1a1a",
+   "bg": "#f3eee6",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on card",
+   "fg": "#5a5254",
+   "bg": "#f3eee6",
+   "kind": "text"
+  },
+  {
+   "name": "light acc on card",
+   "fg": "#4c000f",
+   "bg": "#f3eee6",
+   "kind": "text"
+  },
+  {
+   "name": "light slate on card",
+   "fg": "#2f5d7c",
+   "bg": "#f3eee6",
+   "kind": "text"
+  },
+  {
+   "name": "light rule on card",
+   "fg": "#8a8084",
+   "bg": "#f3eee6",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink on paper",
+   "fg": "#efe8ea",
+   "bg": "#191517",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on paper",
+   "fg": "#b9adb2",
+   "bg": "#191517",
+   "kind": "text"
+  },
+  {
+   "name": "dark acc on paper",
+   "fg": "#f0a0b4",
+   "bg": "#191517",
+   "kind": "text"
+  },
+  {
+   "name": "dark slate on paper",
+   "fg": "#9cc3df",
+   "bg": "#191517",
+   "kind": "text"
+  },
+  {
+   "name": "dark rule on paper",
+   "fg": "#7d7176",
+   "bg": "#191517",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink on card",
+   "fg": "#efe8ea",
+   "bg": "#231e20",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on card",
+   "fg": "#b9adb2",
+   "bg": "#231e20",
+   "kind": "text"
+  },
+  {
+   "name": "dark acc on card",
+   "fg": "#f0a0b4",
+   "bg": "#231e20",
+   "kind": "text"
+  },
+  {
+   "name": "dark slate on card",
+   "fg": "#9cc3df",
+   "bg": "#231e20",
+   "kind": "text"
+  },
+  {
+   "name": "dark rule on card",
+   "fg": "#7d7176",
+   "bg": "#231e20",
+   "kind": "ui"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-05T16:18:51+0530",
+ "files": {
+  "PROTOCOL.md": "fa100256a49e392ad0a0ca4be96598b52b2df6677c98deb1101dceeb507540b1",
+  "environment/pyproject.toml": "0662ca982283e2594abe065caa914f66351bf8a3d2e3d12b242f528363890e62",
+  "environment/uv.lock": "bdf1a03e2d8add28371af64b1d03231e535c3069bbf4cd880444e1e1fb2fe574",
+  "scripts/analysis.py": "c7a02ebd78e2a6bdb99cf846ca6e04f83785ea38333b313277f057e5a81d32ee",
+  "scripts/common.py": "2108b2d5c2702aa5e14fc169b0a304d80a78a5b9c088c46b8e5934bb13089444",
+  "scripts/receipt.py": "3a2efaf8ac9376fba6b11d1efc671f953e0011080ef5d41aaeb5e06cfcb0f1af",
+  "scripts/run_extension.py": "e5ba47ff7b90c03bf3681d1d0764d8f70837b8075accd47a16329802044bfb36",
+  "src/data.py": "c5909eb89e691e2cae5e79af0e8924b203777d9a965c1e892db6ce32a1e6de32",
+  "src/iem.py": "41cdc244b356bddb5286df39be1a3950471d109b545f147ef5cd981b0898255b",
+  "tests/test_iem.py": "84ce8c8bf9ef902ba98186e8334d27b75e43ea862fc98230d22b1da7bd36a9a1"
+ }
+}
