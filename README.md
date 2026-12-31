@@ -1,5 +1,8 @@
 # Seed-square selection in IEM on Oxford 102 Flowers
 
+[Open the study and case explorer](https://harsh23kashyap.github.io/iem-seed-square-selection/)
+
+
 An independent study of "Information-Theoretic Segmentation by Inpainting Error Maximization" (IEM) by Savarese, Kim, Maire, Shakhnarovich and McAllester, CVPR 2021, arXiv 2012.07287v3. IEM segments an image without labels. It searches for the foreground mask whose two regions are hardest to inpaint from each other.
 
 ## Question

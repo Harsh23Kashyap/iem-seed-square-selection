@@ -93,7 +93,7 @@ function render(data: StudyData): void {
   app.innerHTML = `
   <section class="split" aria-labelledby="q">
     <div class="lead">
-      <h1 id="q">Does the starting square matter when IEM cuts a flower from its background?</h1>
+      <h1 id="q">Does the starting square change how well IEM outlines a flower?</h1>
       <p>IEM, from CVPR 2021, segments an object with no labels. It looks for the mask whose inside is hardest to fill in (inpaint) from the outside, and the outside hardest to fill in from the inside. Each run starts from a centred square. The paper tries three squares and keeps the run with the highest inpainting error; the released code uses one square, side 78.</p>
       <h2 class="h-small">Flowers: the paper on ${c1[1]} test images, our check on 100 validation images</h2>
       ${claimP(data, "C7")}
